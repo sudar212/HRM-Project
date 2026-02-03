@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Microsoft HRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-box">M</div>
+                <span>Microsoft HRM</span>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="leave.html">Leave</a></li>
+            </ul>
+            <div class="user-bottom">
+                <div class="user-avatar">SG</div>
+                <div class="user-info">
+                    <p class="user-name">Sudharsan G</p>
+                    <p class="user-role">Technical Support Engineer</p>
+                </div>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <header class="content-header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, here's your overview for today.</p>
+                </div>
+                <div class="date-display">February 3rd, 2026</div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card attendance-card">
+                    <h3>Geolocation Attendance</h3>
+                    <p class="status-msg">You have clocked out for the day</p>
+                    <div class="timer">10:34:21</div>
+                    <button class="action-btn">Clock In</button>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Announcements</h3>
+                    <div class="empty-state">No announcements yet.</div>
+                    <button class="view-all">View All</button>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Company Events</h3>
+                    <div class="empty-state">No events scheduled soon.</div>
+                    <button class="view-all">View All Events</button>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
